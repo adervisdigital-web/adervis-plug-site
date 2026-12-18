@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /$
+Allow: /assets/
+Allow: /brand/
+Allow: /icons/
+Disallow: /
+
+Sitemap: https://plug.adervis.ru/sitemap.xml
